@@ -36,3 +36,10 @@ for reagentes, lotes, pureza in lista_geral:
     Lote = lotes
     Valor = pureza
     print(f' Frasco do Lote: {Lote}, Reagente: {Nome}, Pureza: {Valor}%')
+
+# Exibição da lista contendo apenas os códigos dos lotes aprovados na condição mínima de pureza de 98.0%
+print('\n Lista final contendo os lotes aprovados')
+## Uso de list comprehension para criar uma nova lista contendo apenas os lotes, visando a condicional de maior ou igual
+## a 98.0% de pureza, e exibindo tal lista ao usuário
+lista_final = [valores[1] for valores in lista_geral if valores[2] >= 98.0 ]
+print(f'{lista_final}')
