@@ -28,3 +28,11 @@ print(f"Possuimos {Quantidade_reagentes} reagentes diferentes disponíveis para 
 Combinacao = zip(reagentes, lotes, purezas)
 lista_geral = list(Combinacao)
 
+# Exibição de lista com melhor visualização para o usuário
+print('\n Lista geral dos reagentes e suas especificações\n')
+## Loop que utiliza unpacking para atribuir e exibir os dados de cada reagente, com f-strings para melhor formatação e visualização dos dados
+for reagentes, lotes, pureza in lista_geral:
+    Nome = reagentes
+    Lote = lotes
+    Valor = pureza
+    print(f' Frasco do Lote: {Lote}, Reagente: {Nome}, Pureza: {Valor}%')
